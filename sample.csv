@@ -1,0 +1,6 @@
+name,enabled,action,source,destination,protocol,port
+Demo web,yes,allow,192.0.2.0/24,198.51.100.4,tcp,443
+Demo remote desktop,yes,allow,0.0.0.0/0,198.51.100.8,tcp,3389
+Demo broad access,yes,allow,any,any,any,any
+Demo deny,yes,deny,any,any,any,any
+Demo retired,no,allow,::/0,2001:db8::1,tcp,22
